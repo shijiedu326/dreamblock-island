@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+    <meta name="description" content="梦境方块岛：在漫画风的方块小岛上挖方块、盖房子、找回 10 颗星星碎片点亮灯塔。" />
+    <title>梦境方块岛</title>
+    <script type="module" crossorigin src="./assets/index.07dd5236.js"></script>
+    <link rel="modulepreload" href="./assets/vendor.4dd05d0d.js">
+    <link rel="stylesheet" href="./assets/index.d365b959.css">
+  </head>
+  <body>
+    
+
+    <div class="menu start">
+      <div class="logo">
+        <div class="logo-main">梦境方块岛</div>
+        <div class="logo-sub">找回 10 颗星星碎片，点亮小岛的灯塔！</div>
+      </div>
+      <div class="menu-buttons">
+        <button id="play" class="button big">开始新游戏</button>
+        <button id="resume" class="button big hidden">继续玩</button>
+        <button id="load" class="button">继续上次的岛</button>
+        <button id="save" class="button hidden">保存</button>
+        <button id="mode" class="button">模式：探险</button>
+        <button id="setting" class="button">设置</button>
+        <button id="feature" class="button">玩法说明</button>
+        <button id="exit" class="button hidden">保存并回主菜单</button>
+      </div>
+      <footer class="footer">原创作品 · 引擎改编自开源项目 minecraft-threejs（MIT 协议）</footer>
+    </div>
+
+    <div class="panel features hidden">
+      <h2>玩法说明</h2>
+      <p>
+        <b>目标：</b>岛上藏着 10 颗星星碎片，有的在地面、有的在树顶、有的埋在地底下。右上角的箭头会指向最近的一颗。集齐以后回到红白灯塔旁边，灯塔就会亮起来！
+      </p>
+      <p>
+        <b>鼠标左键：</b>挖方块（挖到的会放进背包）<br />
+        <b>鼠标右键：</b>放方块（探险模式放一块少一块）<br />
+        <b>滚轮 / 数字键：</b>换方块<br />
+        <b>W A S D：</b>走路　<b>空格：</b>跳<br />
+        <b>Shift：</b>蹲下（踩果冻不弹）<br />
+        <b>Q：</b>飞行（只有创造模式能用）<br />
+        <b>C：</b>合成　<b>E 或 Esc：</b>打开菜单　<b>F：</b>全屏
+      </p>
+      <p>
+        <b>白天和夜晚：</b>一天大约 5 分钟。天黑后会冒出偷方块的<b>捣蛋团子</b>，碰到你就偷走一块方块逃跑。对准它点左键打三下，它就“噗”地变成糖果，偷走的方块也会还给你。团子怕光，不敢靠近<b>小夜灯</b>和点亮的灯塔，天一亮就被晒跑了。
+      </p>
+      <p>
+        <b>合成：</b>按 C 打开合成台。树干能做木板，木板能做<b>工作台</b>；把工作台放在地上、站到旁边，就能做白砖、红砖、玻璃、小夜灯，还能用糖果做果冻和云朵。
+      </p>
+      <p>
+        <b>宠物：</b>攒够 3 颗糖果和 2 块糖果石，在工作台旁做一个<b>宠物蛋</b>，就会孵出一只会飞的小云猫。它晚上会帮你撞团子，白天会时不时闻到星星的方向带路。
+      </p>
+      <p>
+        <b>特别的方块：</b>粉色<b>果冻</b>踩上去会弹很高，按住空格弹得更高；天上的<b>云朵</b>可以站上去；<b>糖果石</b>挖起来叮叮响；地底深处有亮晶晶的<b>星光晶块</b>。
+      </p>
+      <p><b>小技巧：</b>树顶的星星够不着？在树旁边一边跳一边往脚下放方块，就能搭一根柱子爬上去，或者找果冻弹上去。</p>
+      <button id="back" class="button">知道了</button>
+    </div>
+
+    <div class="panel settings hidden">
+      <h2>设置</h2>
+      <p id="distance">看多远：3</p>
+      <input type="range" id="distance-input" min="1" max="6" value="3" step="1" />
+      <p id="fov">视角大小：70</p>
+      <input type="range" id="fov-input" min="50" max="100" value="70" step="1" />
+      <p>
+        <label><input type="checkbox" id="music-input" checked /> 背景音乐</label>
+        <label><input type="checkbox" id="sfx-input" checked /> 音效</label>
+      </p>
+      <p><label><input type="checkbox" id="mobs-input" checked /> 晚上出捣蛋团子</label></p>
+      <button id="setting-back" class="button">好了</button>
+    </div>
+
+    <div class="save-modal hidden">已保存！</div>
+  </body>
+</html>
