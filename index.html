@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
     <meta name="description" content="梦境方块岛：在漫画风的方块小岛上挖方块、盖房子、找回 10 颗星星碎片点亮灯塔。" />
     <title>梦境方块岛</title>
-    <script type="module" crossorigin src="./assets/index.07dd5236.js"></script>
-    <link rel="modulepreload" href="./assets/vendor.4dd05d0d.js">
-    <link rel="stylesheet" href="./assets/index.d365b959.css">
+    <script type="module" crossorigin src="./assets/index.46e30c3a.js"></script>
+    <link rel="modulepreload" href="./assets/vendor.4beb3268.js">
+    <link rel="stylesheet" href="./assets/index.4b5502d6.css">
   </head>
   <body>
     
@@ -19,9 +19,8 @@
         <div class="logo-sub">找回 10 颗星星碎片，点亮小岛的灯塔！</div>
       </div>
       <div class="menu-buttons">
-        <button id="play" class="button big">开始新游戏</button>
+        <button id="play" class="button big">开始玩</button>
         <button id="resume" class="button big hidden">继续玩</button>
-        <button id="load" class="button">继续上次的岛</button>
         <button id="save" class="button hidden">保存</button>
         <button id="mode" class="button">模式：探险</button>
         <button id="setting" class="button">设置</button>
@@ -43,7 +42,7 @@
         <b>W A S D：</b>走路　<b>空格：</b>跳<br />
         <b>Shift：</b>蹲下（踩果冻不弹）<br />
         <b>Q：</b>飞行（只有创造模式能用）<br />
-        <b>C：</b>合成　<b>E 或 Esc：</b>打开菜单　<b>F：</b>全屏
+        <b>C：</b>打开背包本（合成 / 蓝图 / 宠物 / 贴纸）　<b>E 或 Esc：</b>打开菜单　<b>F：</b>全屏
       </p>
       <p>
         <b>白天和夜晚：</b>一天大约 5 分钟。天黑后会冒出偷方块的<b>捣蛋团子</b>，碰到你就偷走一块方块逃跑。对准它点左键打三下，它就“噗”地变成糖果，偷走的方块也会还给你。团子怕光，不敢靠近<b>小夜灯</b>和点亮的灯塔，天一亮就被晒跑了。
@@ -53,6 +52,15 @@
       </p>
       <p>
         <b>宠物：</b>攒够 3 颗糖果和 2 块糖果石，在工作台旁做一个<b>宠物蛋</b>，就会孵出一只会飞的小云猫。它晚上会帮你撞团子，白天会时不时闻到星星的方向带路。
+      </p>
+      <p>
+        <b>蓝图：</b>在背包本的“蓝图”页选一张（小屋、拱桥、雪人、树屋、城堡门、火箭），面前地上会出现半透明的幽灵方块，照着放满就完成，能拿到宠物装扮和新配方。红色格子表示放错了，要先挖掉。
+      </p>
+      <p>
+        <b>团子王：</b>到了第 3 个夜晚（或者集齐 5 颗星星以后），戴糖果王冠的团子王会来。站在地上打不动它，要<b>跳起来打它的头顶</b>，打 8 下就赢。它会喊小团子帮忙，还会一把抢走 3 块方块，打败它全都还给你。
+      </p>
+      <p>
+        <b>贴纸册：</b>做到各种第一次就能拿到贴纸，一共 20 张，在背包本的“贴纸”页看。最多可以存 3 个小岛。
       </p>
       <p>
         <b>特别的方块：</b>粉色<b>果冻</b>踩上去会弹很高，按住空格弹得更高；天上的<b>云朵</b>可以站上去；<b>糖果石</b>挖起来叮叮响；地底深处有亮晶晶的<b>星光晶块</b>。
@@ -73,6 +81,13 @@
       </p>
       <p><label><input type="checkbox" id="mobs-input" checked /> 晚上出捣蛋团子</label></p>
       <button id="setting-back" class="button">好了</button>
+    </div>
+
+    <div class="panel slots hidden">
+      <h2>选一个小岛</h2>
+      <p class="slots-mode"></p>
+      <div class="slot-list"></div>
+      <button id="slots-back" class="button">返回</button>
     </div>
 
     <div class="save-modal hidden">已保存！</div>
